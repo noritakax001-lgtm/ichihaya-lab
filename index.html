@@ -133,7 +133,7 @@ dialog p { margin-bottom: 1rem; }
         <ul>
           <li><a href="/company/">会社・代表</a></li>
           <li><a href="/training/">企業・団体向け研修</a></li>
-          <li><a href="#coaching">個人向けサービス</a></li>
+          <li><a href="/personal/">個人向けサービス</a></li>
           <li><a href="#contact">お問い合わせ</a></li>
         </ul>
       </nav>
@@ -213,9 +213,9 @@ dialog p { margin-bottom: 1rem; }
               </div>
               <div class="details">
               <p>今の仕事を続けるか迷っている。人とのやり取りが後になっても引っかかる。これからの暮らし方を見直したい。</p>
-<p><strong>体験セッションでは</strong>、一対一の対話で気になっていることを言葉にし、大切にしたいことや、日常で次に試せる一歩を一緒に考えます。</p>
+<p>一対一のコーチングでは、気になっていることを言葉にし、大切にしたいことを整理します。個別説明会・体験セッションでは、サービスの説明と短い対話を行います。</p>
 <p>自分のペースで取り組める動画・音声プログラムや、少人数で話しながら考えを整理するグループ相談会もあります。</p>
-<a class="cta text-link" href="#trial-inquiry">体験セッションの申し込み窓口を見る</a>
+<a class="cta text-link" href="/personal/">個人向けサービスの詳細を見る</a>
               </div>
             </div>
           </div>
@@ -239,7 +239,7 @@ dialog p { margin-bottom: 1rem; }
                   <h3>個人の方</h3>
                   <p class="contact-channel">受付窓口　Googleフォーム／公式LINE</p>
                   <p>体験セッションのお申し込み後、こちらからご連絡し、日程を調整します。</p>
-                  <button class="cta text-link" type="button" data-destination="お問い合わせ（個人の方）" data-preview-note="公開版では、Googleフォームまたは公式LINEから申し込み方法を選べます。">体験セッションを申し込む</button>
+                  <a class="cta text-link" href="/personal/#contact-personal">体験セッションを申し込む</a>
                 </div>
               </div>
             </div>
@@ -252,23 +252,5 @@ dialog p { margin-bottom: 1rem; }
       <a href="#page-top">ページの先頭へ</a>
     </div>
   </footer>
-  <dialog id="destination" aria-labelledby="destination-title">
-    <h2 id="destination-title">公開時の遷移先</h2>
-    <p><strong id="destination-page"></strong></p>
-    <p id="destination-note"></p>
-    <form method="dialog"><button type="submit" class="cta outline" autofocus>閉じる</button></form>
-  </dialog>
-  <script>
-    const destination = document.querySelector('#destination');
-    const destinationPage = document.querySelector('#destination-page');
-    const destinationNote = document.querySelector('#destination-note');
-    for (const button of document.querySelectorAll('[data-destination]')) {
-      button.addEventListener('click', () => {
-        destinationPage.textContent = button.dataset.destination;
-        destinationNote.textContent = button.dataset.previewNote;
-        destination.showModal();
-      });
-    }
-  </script>
 </body>
 </html>
